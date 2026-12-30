@@ -6,7 +6,7 @@ permalink: /dicerollcalculator/legal/fr/cgu
 counterpart: /dicerollcalculator/legal/en/terms-of-use
 counterpart_lang: en
 ---
-_Dernière mise à jour : 2026-10-08_
+_Dernière mise à jour : 2026-11-12_
 
 > Version française, **seule faisant foi**. Une [traduction anglaise de courtoisie](/dicerollcalculator/legal/en/terms-of-use) est disponible.
 
@@ -25,7 +25,7 @@ Calculatrice de lancer de dés pour parties de jeu de rôle sur table : construc
 ## 4. Accès au service
 
 - Aucun compte requis.
-- Une seule application, **gratuite avec publicités** (Google AdMob, **iOS et Android uniquement** — la version macOS n'en affiche pas). Un **achat unique intégré** « retirer les pubs » les désactive : il n'existe pas d'application payante distincte à télécharger.
+- Une seule application, **gratuite avec publicités** (Google AdMob, **iOS et Android uniquement** — la version macOS n'en affiche pas). Un **achat unique intégré** « Dice Roll Calculator Plus » les désactive et lève les limites de la version gratuite : il n'existe pas d'application payante distincte à télécharger.
 - Usage entièrement **hors-ligne** : l'historique des lancers est stocké localement sur l'appareil (aucune synchronisation serveur). Une connexion internet n'est utilisée que dans deux cas : le chargement des publicités dans la version gratuite, et l'envoi d'un rapport d'incident si l'Application se ferme inopinément (toutes versions, voir la politique de confidentialité). Aucune des deux n'est nécessaire pour lancer des dés.
 
 ## 5. Publicités et contenus tiers
@@ -34,7 +34,7 @@ Sur iOS et Android, la version gratuite affiche des publicités fournies par **G
 
 ## 6. Achat intégré
 
-L'achat « retirer les pubs » est un achat unique non consommable, géré par l'App Store (Apple) sur iOS/macOS et par la facturation Google Play (Google Ireland Limited) sur Android. Il désactive définitivement l'affichage des publicités là où il y en a — iOS et Android. L'achat est unique pour les deux plateformes Apple : acquis sur iOS, il vaut sur macOS. La restauration d'achat est prise en charge.
+L'achat « Dice Roll Calculator Plus » est un achat unique non consommable, géré par l'App Store (Apple) sur iOS/macOS et par la facturation Google Play (Google Ireland Limited) sur Android. Il lève définitivement les limites de la version gratuite (5 jets enregistrés, 20 derniers lancers affichés dans l'historique) et désactive l'affichage des publicités là où il y en a — iOS et Android. Sur macOS, il débloque aussi l'outil en ligne de commande dicecalc. Les limites de la version gratuite ne suppriment jamais rien : les jets déjà enregistrés restent utilisables et l'historique complet est conservé. L'achat est unique pour les deux plateformes Apple : acquis sur iOS, il vaut sur macOS. La restauration d'achat est prise en charge.
 
 ## 7. Propriété intellectuelle
 

@@ -6,7 +6,7 @@ permalink: /dicerollcalculator/legal/en/terms-of-use
 counterpart: /dicerollcalculator/legal/fr/cgu
 counterpart_lang: fr
 ---
-_Last updated: 2026-10-08_
+_Last updated: 2026-11-12_
 
 > Courtesy translation — only the [French version](/dicerollcalculator/legal/fr/cgu) is authoritative.
 
@@ -25,7 +25,7 @@ A dice roller for tabletop role-playing games: build an expression (dice, modifi
 ## 4. Access to the service
 
 - No account required.
-- A single application, **free with advertising** (Google AdMob, **iOS and Android only** — the macOS version displays none). A **one-off in-app purchase**, "remove ads", disables it: there is no separate paid application to download.
+- A single application, **free with advertising** (Google AdMob, **iOS and Android only** — the macOS version displays none). A **one-off in-app purchase**, "Dice Roll Calculator Plus", disables it and lifts the limits of the free version: there is no separate paid application to download.
 - Entirely **offline** use: roll history is stored locally on the device, with no server synchronisation. An internet connection is used in two cases only: loading advertising in the free version, and sending a crash report if the Application closes unexpectedly (all versions — see the privacy policy). Neither is needed to roll dice.
 
 ## 5. Advertising and third-party content
@@ -34,7 +34,7 @@ On iOS and Android, the free version displays advertising provided by **Google A
 
 ## 6. In-app purchase
 
-The "remove ads" purchase is a one-off, non-consumable purchase, handled by the App Store (Apple) on iOS/macOS and by Google Play billing (Google Ireland Limited) on Android. It permanently disables advertising wherever there is any — iOS and Android. The purchase is shared across both Apple platforms: bought on iOS, it also applies on macOS. Purchase restoration is supported.
+The "Dice Roll Calculator Plus" purchase is a one-off, non-consumable purchase, handled by the App Store (Apple) on iOS/macOS and by Google Play billing (Google Ireland Limited) on Android. It permanently lifts the limits of the free version (5 saved rolls, last 20 rolls shown in the history) and disables advertising wherever there is any — iOS and Android. On macOS, it also unlocks the dicecalc command-line tool. The limits of the free version never delete anything: rolls already saved remain usable and the full history is kept. The purchase is shared across both Apple platforms: bought on iOS, it also applies on macOS. Purchase restoration is supported.
 
 ## 7. Intellectual property
 

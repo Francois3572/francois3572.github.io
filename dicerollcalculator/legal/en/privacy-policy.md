@@ -6,7 +6,7 @@ permalink: /dicerollcalculator/legal/en/privacy-policy
 counterpart: /dicerollcalculator/legal/fr/confidentialite
 counterpart_lang: fr
 ---
-_Last updated: 2026-10-18_
+_Last updated: 2026-12-29_
 
 > Courtesy translation — only the [French version](/dicerollcalculator/legal/fr/confidentialite) is authoritative.
 
@@ -20,10 +20,10 @@ François LAMBERT — see the [legal notice](/dicerollcalculator/legal/en/legal-
 |------|---------|-------------|
 | Advertising identifier (IDFA on iOS, Google advertising ID on Android) — **free version, iOS and Android only** | Displaying personalised advertising through Google AdMob | Consent (Google UMP SDK, supplemented on iOS by App Tracking Transparency) |
 | Dice roll history | App functionality — stored **locally only** (SQLite — Application Support directory on iOS/macOS, private internal storage on Android), never transmitted | — (no transmission, no legal basis required) |
-| Purchase receipt (App Store or Google Play, depending on the platform) — **paid version only** | Validating the "remove ads" purchase | Performance of a contract (the purchase) |
+| Purchase receipt (App Store or Google Play, depending on the platform) — **paid version only** | Validating the "Dice Roll Calculator Plus" purchase | Performance of a contract (the purchase) |
 | Technical diagnostic data when the app crashes — **all versions, all three platforms** | Fixing defects in the app (§4) | Legitimate interest: keeping the app reliable |
 
-The paid version — or the free version once "remove ads" has been purchased — displays **no advertising**. Once it knows the purchase has been made, the app no longer starts the Google SDK: no consent form, no tracking authorisation request, no advertising identifier transmitted. Two limits come from the way the SDK works: during the session in which you make the purchase, the SDK that has already started keeps running until the app is closed; after a reinstall or on a new device, it may start once, until the store confirms the purchase. The crash reports described in §4 do apply to it like to any other version: fixing a crash does not depend on how the app is funded.
+The paid version — or the free version once "Dice Roll Calculator Plus" has been purchased — displays **no advertising**. Once it knows the purchase has been made, the app no longer starts the Google SDK: no consent form, no tracking authorisation request, no advertising identifier transmitted. Two limits come from the way the SDK works: during the session in which you make the purchase, the SDK that has already started keeps running until the app is closed; after a reinstall or on a new device, it may start once, until the store confirms the purchase. The crash reports described in §4 do apply to it like to any other version: fixing a crash does not depend on how the app is funded.
 
 **The home screen widget reads the same data, on the device.** On iOS and macOS, saved rolls and the last roll are copied into a container shared between the app and its extension (an "App Group"): that is the only way an extension can read its application's data. On Android, the widget opens the app's local database directly. In both cases nothing leaves the device — with the understanding that a roll name you choose may then be displayed on your home screen.
 
@@ -39,9 +39,9 @@ To serve and measure ads and to prevent fraud, Google's SDK also transmits, incl
 
 ## 4. Crash reports
 
-When the app closes unexpectedly, a technical report is sent to **Sentry** (Functional Software, Inc.) so that the defect can be fixed. This applies to **all versions and all three platforms** — it is independent of advertising and of the "remove ads" purchase.
+When the app closes unexpectedly, a technical report is sent to **Sentry** (Functional Software, Inc.) so that the defect can be fixed. This applies to **all versions and all three platforms** — it is independent of advertising and of the "Dice Roll Calculator Plus" purchase.
 
-**What the report contains**: the crash stack trace, the app version, the operating system version, the device model, the language, and an installation identifier drawn at random by the app. That identifier only serves to tell how many distinct devices a given defect affects; it does not designate you, and it disappears if the app is uninstalled.
+**What the report contains**: the crash stack trace, the app version, the operating system version, the device model, the language, the status of the "Dice Roll Calculator Plus" purchase (purchased, not purchased or not yet known), and an installation identifier drawn at random by the app. The purchase status serves to tell whether a defect affects the free version, the paid version or both; no price, date or transaction reference comes with it. The installation identifier only serves to tell how many distinct devices a given defect affects; it does not designate you, and it disappears if the app is uninstalled.
 
 **What it does not contain**: no advertising identifier, no screenshot, nothing from your roll history (saved roll names included), no email address. The app is configured not to transmit your IP address — with the understanding that, as with any connection to a server, the server sees the address the connection comes from at the moment it is made.
 
@@ -49,7 +49,7 @@ When the app closes unexpectedly, a technical report is sent to **Sentry** (Func
 
 - Sentry privacy policy: https://sentry.io/privacy/
 
-**Legal basis**: legitimate interest — an app that crashes without its publisher being able to know it does not get fixed. You may object to this processing by writing to the contact address (§9).
+**Legal basis**: legitimate interest — an app that crashes without its publisher being able to know it does not get fixed. You may object to this processing at any time from within the app: **Settings › Privacy › "Send crash reports"**. With the switch off, no report is sent any more, including any waiting to be sent, and this carries over to later launches. You may also write to the contact address (§9).
 
 ## 5. Retention
 
